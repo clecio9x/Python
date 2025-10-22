@@ -1,0 +1,132 @@
+<html><body><h1>Mini-relatório dos Experimentos</h1>
+<p>Nome do Aluno: Clécio Teixeira de Oliveira</p>
+<p>Gerado em: 2025-10-22 18:33:10 (Horário de Brasília, UTC-3)</p>
+<h2>1. Resumo rápido</h2>
+<ul>
+<li>Número de repetições por configuração: 30 (N_run = 30)</li>
+<li>População (GA): 50; Gerações: 500; Torneio k=3; Crossover rate=0.8; Mutação por gene=0.02; Elitismo = 2</li>
+</ul>
+<h2>2. Estatísticas por configuração</h2>
+<p>Tabela: média e desvio padrão (extraído de results_summary.csv)</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">config</th>
+<th style="text-align: right;">mean</th>
+<th style="text-align: right;">std</th>
+<th style="text-align: right;">n</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">GA_one_point</td>
+<td style="text-align: right;">1038</td>
+<td style="text-align: right;">4.43342</td>
+<td style="text-align: right;">30</td>
+</tr>
+<tr>
+<td style="text-align: left;">GA_two_point</td>
+<td style="text-align: right;">1038.33</td>
+<td style="text-align: right;">3.92458</td>
+<td style="text-align: right;">30</td>
+</tr>
+<tr>
+<td style="text-align: left;">GA_uniform</td>
+<td style="text-align: right;">1039.17</td>
+<td style="text-align: right;">2.52003</td>
+<td style="text-align: right;">30</td>
+</tr>
+<tr>
+<td style="text-align: left;">HC_traditional</td>
+<td style="text-align: right;">992.833</td>
+<td style="text-align: right;">41.7249</td>
+<td style="text-align: right;">30</td>
+</tr>
+<tr>
+<td style="text-align: left;">HC_stochastic</td>
+<td style="text-align: right;">909.9</td>
+<td style="text-align: right;">64.2298</td>
+<td style="text-align: right;">30</td>
+</tr>
+</tbody>
+</table>
+<p>Estatísticas detalhadas a partir de todas as execuções:</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">config</th>
+<th style="text-align: right;">mean_fitness</th>
+<th style="text-align: right;">std_fitness</th>
+<th style="text-align: right;">min</th>
+<th style="text-align: right;">max</th>
+<th style="text-align: right;">median</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">GA_one_point</td>
+<td style="text-align: right;">1038</td>
+<td style="text-align: right;">4.43342</td>
+<td style="text-align: right;">1027</td>
+<td style="text-align: right;">1042</td>
+<td style="text-align: right;">1037</td>
+</tr>
+<tr>
+<td style="text-align: left;">GA_two_point</td>
+<td style="text-align: right;">1038.33</td>
+<td style="text-align: right;">3.92458</td>
+<td style="text-align: right;">1027</td>
+<td style="text-align: right;">1042</td>
+<td style="text-align: right;">1037</td>
+</tr>
+<tr>
+<td style="text-align: left;">GA_uniform</td>
+<td style="text-align: right;">1039.17</td>
+<td style="text-align: right;">2.52003</td>
+<td style="text-align: right;">1037</td>
+<td style="text-align: right;">1042</td>
+<td style="text-align: right;">1037</td>
+</tr>
+<tr>
+<td style="text-align: left;">HC_stochastic</td>
+<td style="text-align: right;">909.9</td>
+<td style="text-align: right;">64.2298</td>
+<td style="text-align: right;">757</td>
+<td style="text-align: right;">1008</td>
+<td style="text-align: right;">932.5</td>
+</tr>
+<tr>
+<td style="text-align: left;">HC_traditional</td>
+<td style="text-align: right;">992.833</td>
+<td style="text-align: right;">41.7249</td>
+<td style="text-align: right;">891</td>
+<td style="text-align: right;">1042</td>
+<td style="text-align: right;">1000.5</td>
+</tr>
+</tbody>
+</table>
+<h2>3. Comentários sobre convergência</h2>
+<p>Veja o gráfico de convergência (média ± desvio por geração):</p>
+<p><img alt="Convergência" src="convergence.png" /></p>
+<h2>4. Boxplot comparativo</h2>
+<p>Boxplot comparando fitness final das configurações:</p>
+<p><img alt="Boxplot" src="boxplot.png" /></p>
+<h2>5. Interpretações automáticas (rápidas)</h2>
+<ul>
+<li>Melhor média de fitness: <strong>GA_uniform</strong> com média = 1039.17 (std = 2.52)</li>
+<li>Pior média de fitness: <strong>HC_stochastic</strong> com média = 909.90</li>
+<li>Menor variabilidade (std): <strong>GA_uniform</strong> (std = 2.52)</li>
+<li>Maior variabilidade (std): <strong>HC_stochastic</strong> (std = 64.23)</li>
+</ul>
+<h2>6. Arquivos gerados</h2>
+<ul>
+<li>results_summary.csv (resumo por configuração)</li>
+<li>results_all_runs.csv (todas as execuções)</li>
+<li>convergence.png</li>
+<li>boxplot.png</li>
+</ul>
+<h2>7. Observações e próximas sugestões</h2>
+<ul>
+<li>Se desejar análises estatísticas formais (ANOVA, t-tests, testes não paramétricos), posso adicionar o código e gerar p-values.</li>
+<li>Se quiser que eu gere um PDF final, instale pandoc ou wkhtmltopdf ou posso gerar um HTML mais elaborado.</li>
+</ul></body></html>
